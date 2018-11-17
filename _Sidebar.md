@@ -1,1 +1,1 @@
-Definition of Terms
+[Definition of Terms](https://github.com/russelonato/ariel/wiki/Definition-of-Terms)
