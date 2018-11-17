@@ -1,0 +1,1 @@
+Product Owner - a person or entity that dictates what the system is in its entirety.
